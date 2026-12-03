@@ -6331,11 +6331,11 @@ musicbutton("raining men",function()
 	RequestCommand:InvokeServer(";music 79999206651848 ;pitch 0.22 ;volume inf")
 end)
 
-musicbutton("bust down bloxiana",function()
+musicbutton("anonymous",function()
 	local ReplicatedStorage = game:GetService("ReplicatedStorage")
 	local RequestCommand = ReplicatedStorage:WaitForChild("HDAdminHDClient").Signals.RequestCommandSilent
 
-	RequestCommand:InvokeServer(";music 109491445050721 ;pitch 0.06 ;volume inf")
+	RequestCommand:InvokeServer(";music 1840712882 ;volume inf")
 end)
 
 musicbutton("looping the rooms",function()
