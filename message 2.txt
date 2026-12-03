@@ -2732,7 +2732,7 @@ decalbutton("pingu", 382332426, Color3.new(1,1,1))
 decalbutton("rip g00by", 12169362233, Color3.new(0,1,0))
 
 decalbutton("anonymous (particle)", 127476787, Color3.new(1,1,1))
-decalbutton("gaben (particle)", 238182091, Color3.new(0.9,0.9,0.9))
+decalbutton("mateo o algo", 137056650585520, Color3.new(0.9,0.9,0.9))
 decalbutton("mountain dew (particle)", 8979672, Color3.new(0,0.5,0))
 decalbutton("doritos (particle)", 176067516, Color3.new(0.5,0,0))
 decalbutton("mlg (particle)", 179012130, Color3.new(0,0,0.5))
@@ -6268,11 +6268,11 @@ musicbutton("original sparta remix",function()
 	RequestCommand:InvokeServer(";music 140240856766854 ;pitch 0.2 ;volume inf")
 end)
 
-musicbutton("holy fuck lois (how is this still up)",function()
+musicbutton("keys",function()
 	local ReplicatedStorage = game:GetService("ReplicatedStorage")
 	local RequestCommand = ReplicatedStorage:WaitForChild("HDAdminHDClient").Signals.RequestCommandSilent
 
-	RequestCommand:InvokeServer(";music 105819456196233 ;pitch 0.29 ;volume inf")
+	RequestCommand:InvokeServer(";music 122624527784784 ;volume inf")
 end)
 
 musicbutton("smoke weed everyday (how is this still up)",function()
