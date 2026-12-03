@@ -2732,7 +2732,7 @@ decalbutton("pingu", 382332426, Color3.new(1,1,1))
 decalbutton("rip g00by", 12169362233, Color3.new(0,1,0))
 
 decalbutton("anonymous (particle)", 127476787, Color3.new(1,1,1))
-decalbutton("mateo o algo", 137056650585520, Color3.new(0.9,0.9,0.9))
+decalbutton("kies", 89976803503521, Color3.new(0.9,0.9,0.9))
 decalbutton("mountain dew (particle)", 8979672, Color3.new(0,0.5,0))
 decalbutton("doritos (particle)", 176067516, Color3.new(0.5,0,0))
 decalbutton("mlg (particle)", 179012130, Color3.new(0,0,0.5))
